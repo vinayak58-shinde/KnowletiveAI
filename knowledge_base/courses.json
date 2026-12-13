@@ -1,0 +1,96 @@
+
+
+{
+  "company": "Knowletive",
+  "mode": "development",
+  "data_status": "fictional_demo_data_not_verified_company_data",
+  "currency": "INR",
+  "courses": [
+    {
+      "id": "C001",
+      "name": "Data Analytics",
+      "domain": "analytics",
+      "duration": "4 months",
+      "fee": 25000,
+      "level": "beginner",
+      "eligibility": "Basic computer knowledge",
+      "modules": [
+        "Excel",
+        "SQL",
+        "Power BI",
+        "Data Visualization"
+      ],
+      "internship": "Not verified - demonstration only",
+      "placement_assistance": "Not verified - demonstration only"
+    },
+    {
+      "id": "C002",
+      "name": "Artificial Intelligence Fundamentals",
+      "domain": "artificial intelligence",
+      "duration": "3 months",
+      "fee": 20000,
+      "level": "beginner",
+      "eligibility": "Basic computer knowledge",
+      "modules": [
+        "AI Fundamentals",
+        "Machine Learning Concepts",
+        "Generative AI",
+        "Prompt Engineering"
+      ],
+      "internship": "Not verified - demonstration only",
+      "placement_assistance": "Not verified - demonstration only"
+    },
+    {
+      "id": "C003",
+      "name": "Product Management",
+      "domain": "product management",
+      "duration": "3 months",
+      "fee": 18000,
+      "level": "beginner",
+      "eligibility": "Any graduate",
+      "modules": [
+        "Product Strategy",
+        "Market Research",
+        "User Stories",
+        "Product Analytics"
+      ],
+      "internship": "Not verified - demonstration only",
+      "placement_assistance": "Not verified - demonstration only"
+    },
+    {
+      "id": "C004",
+      "name": "Digital Marketing",
+      "domain": "marketing",
+      "duration": "2 months",
+      "fee": 12000,
+      "level": "beginner",
+      "eligibility": "Basic computer knowledge",
+      "modules": [
+        "SEO",
+        "Social Media Marketing",
+        "Google Ads",
+        "Marketing Analytics"
+      ],
+      "internship": "Not verified - demonstration only",
+      "placement_assistance": "Not verified - demonstration only"
+    },
+    {
+      "id": "C005",
+      "name": "Full Stack Development",
+      "domain": "development",
+      "duration": "6 months",
+      "fee": 35000,
+      "level": "beginner",
+      "eligibility": "Basic programming knowledge recommended",
+      "modules": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Python",
+        "Databases"
+      ],
+      "internship": "Not verified - demonstration only",
+      "placement_assistance": "Not verified - demonstration only"
+    }
+  ]
+}
